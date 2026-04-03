@@ -1,0 +1,17 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+  --earth-brown: #5d4037;
+  --warm-cream: #fdfaf5;
+  --sage-green: #8a9a5b;
+}
+
+body {
+  margin: 0;
+  background-color: var(--warm-cream);
+  /* A soft vignette makes the center "glow" */
+  background: radial-gradient(circle, #ffffff 0%, #f7f3e9 100%);
+  font-family: 'Crimson Pro', serif;
+  color: var(--earth-brown);
+}

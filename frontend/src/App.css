@@ -1,0 +1,6 @@
+body {
+  margin: 0;
+  /* A soft radial gradient creates a "warm glow" from the center */
+  background: radial-gradient(circle, #fffdf5 0%, #f5f5dc 100%);
+  font-family: 'Georgia', serif;
+}
